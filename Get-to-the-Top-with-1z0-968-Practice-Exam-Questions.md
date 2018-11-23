@@ -5,7 +5,7 @@ There are so many students that apply for Oracle Global Human Resources Cloud Ce
 Oracle is a prominent name in the IT World and can surely get you your dream job. But being big in the market means the competition can’t be neglected, so to speak Oracle Time and Labor Cloud 2017 Implementation Essentials Certification Exam get updated every year. New words, new technologies bring with them some new challenges. However, there is one way to fathom the consequences and that is 1z0-968 Dumps. PDF Dumps are being largely used and are quite effective too. 
 Testcollection.us is one of the largest 1z0-968 TestCollection selling website and have been in this business for a long time. With that being said we have a lot of experience at tackling Oracle Global Human Resources Cloud Certification Exam challenges. If you are truly want to achieve your Oracle certification within meantime you can totally count on us. With the simple instructions, we give you will be able to become a specialist in no time. 
 
-![https://i.imgur.com/crRlZFE.jpg](1z0-968 Exam Questions)
+![1z0-968 ExamCollection](https://i.imgur.com/crRlZFE.jpg)
 
 ### Solid 1z0-968 Real Exam Dumps for Preparing the Oracle Time and Labor Cloud 2017 Implementation Essentials Certification Exam
 
